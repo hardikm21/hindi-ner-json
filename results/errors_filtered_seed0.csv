@@ -1,0 +1,620 @@
+i,category,detail,type
+5,wrong type,'आसियान' gold LOC → pred ORG,LOC
+5,boundary: too short,gold 'पूर्व एशिया' LOC → pred 'एशिया' LOC,LOC
+6,spurious entity,'लुक ईस्ट' ORG,ORG
+10,missed entity,'राष्ट्रीय स्वच्छ विद्यालय' ORG,ORG
+14,boundary: too short + wrong type,gold 'पंजाब सरकार' ORG → pred 'पंजाब' LOC,ORG
+14,boundary: too long,gold 'केंद्रीय पर्यावरण' ORG → pred 'केंद्रीय पर्यावरण मंत्री एवं वन मंत्रालय' ORG,ORG
+14,missed entity,'वन मंत्रालय' ORG,ORG
+16,spurious entity,'स्मार्ट इंडिया' ORG,ORG
+16,missed entity,'श्री' PER,PER
+17,missed entity,'एससीसी' ORG,ORG
+19,missed entity,'अखिल भारतीय कांग्रेस' ORG,ORG
+22,wrong type,'तलचर' gold LOC → pred ORG,LOC
+22,wrong type,'रामागुण्डम' gold LOC → pred ORG,LOC
+22,missed entity,'सिंदरी' ORG,ORG
+23,spurious entity,'भारत' LOC,LOC
+23,boundary: too short,gold 'भिवानी ज़िले' LOC → pred 'भिवानी' LOC,LOC
+26,missed entity,'ग्राम सभा' ORG,ORG
+26,missed entity,'पंचायत' LOC,LOC
+29,boundary: too long,gold 'रविशंकर प्रसाद' PER → pred 'श्री रविशंकर प्रसाद' PER,PER
+29,missed entity,'राष्ट्रीय ब्रॉडबैंड मिशन' ORG,ORG
+31,missed entity,'कोलकाता' LOC,LOC
+41,invalid JSON,"{""entities"": [{""text"": ""अशोक लीलैंड"", ""type"": ""ORG""}, {""text"": ""बीईएमएल"", ""type""",ORG
+45,missed entity,'बॉक्स' ORG,ORG
+46,text not copied exactly,'दिव्यांका त्रिपाठी' PER,PER
+46,missed entity,'दिव्यंका त्रिपाठी' PER,PER
+47,invalid JSON,"{""entities"": [{""text"": ""मोदी"", ""type"": ""PER""}, {""text"": ""जम्मू"", ""type"": ""LOC""},",PER
+48,wrong type,'मालगो' gold LOC → pred PER,LOC
+51,missed entity,'सिबिल' ORG,ORG
+53,boundary: too short,gold 'उत्तर प्रदेश' LOC → pred 'प्रदेश' LOC,LOC
+61,boundary: too long,gold 'मिण्टडू' LOC → pred 'मिण्टडू नदी' LOC,LOC
+64,missed entity,'सिक्कम' LOC,LOC
+67,spurious entity,'उत्तर क्षेत्र' LOC,LOC
+67,spurious entity,'केन्द्र' ORG,ORG
+69,missed entity,'केंद्र सरकार' ORG,ORG
+71,boundary: too short,gold 'पूर्वी गोदावरी' LOC → pred 'गोदावरी' LOC,LOC
+76,missed entity,'अमेरिका' LOC,LOC
+79,spurious entity,'ईएमवी' ORG,ORG
+80,spurious entity,'एडीजी सुरक्षा' ORG,ORG
+80,text not copied exactly,'पुलिस विभाग' ORG,ORG
+80,missed entity,'गृह ( पुलिस ) विभाग अनुभाग - 16' ORG,ORG
+82,spurious entity,'सूरक्षाबलों' ORG,ORG
+85,boundary: too long,gold 'करतारपुर' LOC → pred 'करतारपुर गलियारे' LOC,LOC
+86,boundary: too short + wrong type,gold 'कल्कीपीठ के आचार्य प्रमोद' PER → pred 'कल्कीपीठ' ORG,PER
+86,spurious entity,'आचार्य प्रमोद कृष्णम' PER,PER
+88,missed entity,'टॉल्मी' PER,PER
+89,missed entity,'रेल क्लाउड परियोजना' ORG,ORG
+95,spurious entity,'एंडर' PER,PER
+101,boundary: too short + wrong type,gold '6 सीजीओ काम्प्लेक्स' LOC → pred 'सीजीओ काम्प्लेक्स' ORG,LOC
+102,boundary: too long,gold 'केएसके महानदी पावर' ORG → pred 'केएसके महानदी पावर लिमिटेड' ORG,ORG
+107,spurious entity,'अखिल भारतीय शान्ति सम्मेलन' ORG,ORG
+111,missed entity,'मनोदर्पण' ORG,ORG
+113,spurious entity,'शॉटवेल' ORG,ORG
+114,spurious entity,'परिषद' ORG,ORG
+118,boundary: too long,gold 'एसए बोबडे' PER → pred 'न्यायमूर्ति एसए बोबडे' PER,PER
+118,boundary: too long,gold 'धनन्जय वाई चन्द्रचूड' PER → pred 'न्यायमूर्ति धनन्जय वाई चन्द्रचूड' PER,PER
+118,boundary: too long,gold 'अशोक भूषण' PER → pred 'न्यायमूर्ति अशोक भूषण' PER,PER
+118,boundary: too long,gold 'एस अब्दुल नजीर' PER → pred 'न्यायमूर्ति एस अब्दुल नजीर' PER,PER
+120,spurious entity,'आत्म - निर्भर भारत' ORG,ORG
+121,spurious entity,'तैमूरी' PER,PER
+124,spurious entity,'राष्ट्रीय नायक' ORG,ORG
+128,spurious entity,'एमओयू' ORG,ORG
+128,spurious entity,'एमओसी' ORG,ORG
+131,boundary: too short,gold 'रोनाल कैल डे - लुईस' PER → pred 'रोनाल कैल डे' PER,PER
+131,boundary: too short,gold 'कैशेल ब्लेक डे - लुईस' PER → pred 'लुईस' PER,PER
+131,spurious entity,'लुईस' PER,PER
+131,spurious entity,'कैशेल ब्लेक डे' PER,PER
+132,spurious entity,'आरटीआई' ORG,ORG
+144,boundary: too short + wrong type,gold 'जम्मू - कश्मीर' ORG → pred 'जम्मू' LOC,ORG
+144,spurious entity,'कश्मीर' LOC,LOC
+145,boundary: too short,gold 'कामराज - काली मंदिर' LOC → pred 'कामराज' LOC,LOC
+145,spurious entity,'काली मंदिर' LOC,LOC
+145,boundary: too short,gold 'हरिद्वार रेलवे स्टेशन' LOC → pred 'हरिद्वार रेलवे' LOC,LOC
+149,missed entity,'विधान परिषद' ORG,ORG
+149,missed entity,'विधान परिषद' ORG,ORG
+153,spurious entity,'विधानसभा' ORG,ORG
+154,boundary: too long + wrong type,gold 'देवरिया' LOC → pred 'एसपी देवरिया श्रीपति मिश्रा' PER,LOC
+154,missed entity,'श्रीपति मिश्रा' PER,PER
+155,spurious entity,'दक्षिणी क्षेत्र' LOC,LOC
+155,missed entity,'एपी' LOC,LOC
+155,missed entity,'टीजी' LOC,LOC
+155,missed entity,'कर्नाटक' LOC,LOC
+158,missed entity,'कांग्रेसी' ORG,ORG
+159,boundary: too short,gold 'समन्वय पुलिस वायरलेस ( डीसीपीडब्ल्यू ) निदेशालय' ORG → pred 'डीसीपीडब्ल्यू' ORG,ORG
+162,missed entity,'आसियान' LOC,LOC
+164,missed entity,'मास' PER,PER
+164,missed entity,'यूरोपीय मुद्रा कोष' ORG,ORG
+165,boundary: too long,gold 'अमेरिका' LOC → pred 'संयुक्त राज्य अमेरिका' LOC,LOC
+165,spurious entity,'Schering' ORG,ORG
+167,spurious entity,'निस' LOC,LOC
+168,invalid JSON,"{""entities"": [{""text"": ""सीआईआई"", ""type"": ""ORG""}, {""text"": ""फिक्की"", ""type"": ""ORG",ORG
+172,boundary: too long,gold 'पौलुस' PER → pred 'प्रेषित पौलुस' PER,PER
+172,spurious entity,'मसीहा' PER,PER
+172,missed entity,'ख्रिस्त' PER,PER
+178,spurious entity,'धड़क' PER,PER
+181,spurious entity,'मेरोनपान' LOC,LOC
+181,missed entity,'जापान' LOC,LOC
+182,spurious entity,'क्रिप्टन' ORG,ORG
+186,wrong type,'ब्रिटिश गयाना' gold LOC → pred ORG,LOC
+186,boundary: too short,gold 'संयुक्त द्वीप समूह' LOC → pred 'संयुक्त द्वीप' LOC,LOC
+189,spurious entity,'नाबम रबिया' PER,PER
+189,boundary: too long + wrong type,gold 'बामग' ORG → pred 'बामग फेलिक्स' PER,ORG
+189,missed entity,'एस' ORG,ORG
+189,missed entity,'एस' ORG,ORG
+189,missed entity,'फेलिक्स' PER,PER
+190,spurious entity,'विधानसभा' ORG,ORG
+190,missed entity,'निर्वाचन विभाग' ORG,ORG
+193,spurious entity,'विश्व तीरंदाजी' ORG,ORG
+198,spurious entity,'रांझणा' LOC,LOC
+200,spurious entity,'ए - इश्क' PER,PER
+202,spurious entity,'गोरी' PER,PER
+206,boundary: too long,gold 'कर्नाटक सरकार' ORG → pred 'कर्नाटक सरकार के इन्फॉर्मेशन टेक्नोलॉजी संबंधी विजन ग्रुप' ORG,ORG
+206,spurious entity,'बायोटेक्नोलॉजी एंड स्टार्टअप' ORG,ORG
+213,boundary: too long + wrong type,gold 'भारत' LOC → pred 'भारत सरकार' ORG,LOC
+213,boundary: too long + wrong type,gold 'कर्नाटक' LOC → pred 'कर्नाटक सोसायटीज' ORG,LOC
+214,wrong type,'सुमावली' gold LOC → pred PER,LOC
+214,wrong type,'दिमनी' gold LOC → pred PER,LOC
+215,spurious entity,'आईपी' ORG,ORG
+220,spurious entity,'नागरिक उड्डयन' ORG,ORG
+221,spurious entity,'सहकारी अपील न्यायालयों' ORG,ORG
+221,spurious entity,'सिविल राजस्व न्यायालय' ORG,ORG
+222,spurious entity,'एसआईटी' ORG,ORG
+225,spurious entity,'राज्य विधानसभाओं' ORG,ORG
+226,invalid JSON,"{""entities"": [{""text"": ""पर्थ स्कॉर्चर्स"", ""type"": ""ORG""}, {""text"": ""मिचेल मार्श""",ORG
+232,spurious entity,'लोलहवीं इम्मेर' LOC,LOC
+233,boundary: too long + wrong type,gold 'अर्जुन' PER → pred 'अर्जुन आर्मर्ड रिकवरी एंड रिपेयर व्हीकल' ORG,PER
+233,boundary: too long + wrong type,gold 'अर्जुन' PER → pred 'अर्जुन एआरआरवी' ORG,PER
+234,missed entity,'ऑस्ट्रेलियाई' LOC,LOC
+235,boundary: too short,gold 'बादुश जेल' LOC → pred 'बादुश' LOC,LOC
+236,text not copied exactly,'ट्विटर' ORG,ORG
+236,missed entity,'ट्वीटर' ORG,ORG
+245,spurious entity,'सरदार साहब' PER,PER
+248,spurious entity,'सिक्स सिग्मा' ORG,ORG
+251,spurious entity,'ताल्लुक स्तर के न्यायालयों' ORG,ORG
+251,missed entity,'राष्ट्रीय लोक अदालतें' ORG,ORG
+256,spurious entity,'ऍरिस' LOC,LOC
+260,spurious entity,'सूबे' LOC,LOC
+261,wrong type,'रामफौसा' gold PER → pred ORG,PER
+263,spurious entity,'स्वच्छ भारत मिशन' ORG,ORG
+263,missed entity,'प्रोजेक्ट मॉनिटरिंग यूनिट' ORG,ORG
+264,missed entity,'पार्टी मुख्यालय' LOC,LOC
+267,missed entity,'जोनल यूनिट' ORG,ORG
+270,boundary: too long,gold 'सुशील' PER → pred 'सुशील इकलौते' PER,PER
+271,wrong type,'दहानू' gold LOC → pred PER,LOC
+274,spurious entity,'साउथ कोरियन' LOC,LOC
+275,spurious entity,'ओड' PER,PER
+277,boundary: too long,gold 'ज़ीबैक' LOC → pred 'ज़ीबैक काउण्टी' LOC,LOC
+278,spurious entity,'न' PER,PER
+280,boundary: too long,gold 'पठानकोट' LOC → pred 'प्रस्थान पठानकोट' LOC,LOC
+284,missed entity,'हप्र' LOC,LOC
+286,spurious entity,'बैटल्शिप' PER,PER
+291,missed entity,'फैंस' LOC,LOC
+294,missed entity,'दुर्गम पर्वतीय पास' LOC,LOC
+296,boundary: too short,gold 'जम्मू - कश्मीर' LOC → pred 'जम्मू' LOC,LOC
+296,boundary: too short,gold 'जम्मू - कश्मीर' LOC → pred 'जम्मू' LOC,LOC
+296,spurious entity,'कश्मीर' LOC,LOC
+298,spurious entity,'लुआ' ORG,ORG
+303,boundary: too short,gold 'लेह - लद्दाख' LOC → pred 'लेह' LOC,LOC
+303,spurious entity,'लद्दाख' LOC,LOC
+303,boundary: too short,gold 'गलवान घाटी' LOC → pred 'गलवान' LOC,LOC
+306,spurious entity,'तरकश' LOC,LOC
+306,spurious entity,'दीपक' PER,PER
+306,spurious entity,'बेड़ा' ORG,ORG
+306,text not copied exactly,'रमननीत सिंह' PER,PER
+306,missed entity,'रवनीत सिंह' PER,PER
+309,wrong type,'श्रीभारत' gold PER → pred LOC,PER
+310,boundary: too short,gold 'बालटाल आधार शिविर' LOC → pred 'बालटाल' LOC,LOC
+310,boundary: too short,gold 'पहलगाम आधार शिविर' LOC → pred 'पहलगाम' LOC,LOC
+313,boundary: too short,gold 'जद ( यू )' ORG → pred 'जद' ORG,ORG
+318,boundary: too short,gold 'स्वामी विवेकानंद' PER → pred 'विवेकानंद' PER,PER
+321,missed entity,'मुतंगी मस्जिद' ORG,ORG
+324,boundary: too long,gold 'भारत सरकार' ORG → pred 'भारत सरकार के भारी उद्योग और सार्वजनिक उपक्रम मंत्रालय' ORG,ORG
+324,missed entity,'सार्वजनिक उपक्रम मंत्रालय' ORG,ORG
+324,missed entity,'संसद' ORG,ORG
+325,boundary: too long,gold 'पंचायत राज' ORG → pred 'पंचायत राज अधिनयम' ORG,ORG
+326,missed entity,'वाणिज्य और उद्योग' ORG,ORG
+327,invalid JSON,"{""entities"": [{""text"": ""फाफ डु प्लेसिस"", ""type"": ""PER""}, {""text"": ""डेल एगर"", ""ty",PER
+329,text not copied exactly,'यूनिक्ड आइडेंटिफिकेशन अथॉरिटी ऑफ इंडिया' ORG,ORG
+329,spurious entity,'mAadhaar' ORG,ORG
+329,missed entity,'यूनिक आइडेंटिफिकेशन अथॉरिटी ऑफ इंडिया' ORG,ORG
+330,text not copied exactly,'हॉली' PER,PER
+330,text not copied exactly,'एचेल' LOC,LOC
+330,missed entity,'होली एंजेल्स के आरसी चर्च' ORG,ORG
+330,missed entity,'हेल' LOC,LOC
+333,spurious entity,'InstaBIZ' ORG,ORG
+335,spurious entity,'वॉट्सएप ग्रुप' ORG,ORG
+336,wrong type,'वाजपेयी' gold ORG → pred PER,ORG
+337,boundary: too short,gold 'जिंदल स्टेनलेस हिसार लिमिटेड' ORG → pred 'हिसार लिमिटेड' ORG,ORG
+337,boundary: too long,gold 'जिंदल' PER → pred 'अभिमन्यु जिंदल' PER,PER
+340,text not copied exactly,'हिमांंशी खुराना' PER,PER
+340,missed entity,'हिमांशी खुराना' PER,PER
+344,boundary: too short,gold 'अलेप्पो के नदी' LOC → pred 'अलेप्पो' LOC,LOC
+344,spurious entity,'बीओडी' ORG,ORG
+345,text not copied exactly,'राजन सिंह' PER,PER
+345,missed entity,'महारावल रतन सिंह' PER,PER
+352,missed entity,'ट्विटर' ORG,ORG
+356,boundary: too short,gold 'एस सोमनाथ' PER → pred 'सोमनाथ' PER,PER
+357,spurious entity,'चंद्रयान' ORG,ORG
+358,spurious entity,'उच्चस्तरीय समिति' ORG,ORG
+361,missed entity,'तकहर' LOC,LOC
+366,spurious entity,'एपी' ORG,ORG
+368,boundary: too short,gold 'जम्मू - कश्मीर' LOC → pred 'जम्मू' LOC,LOC
+368,spurious entity,'कश्मीर' LOC,LOC
+368,missed entity,'गृह मंत्रालय' ORG,ORG
+373,spurious entity,'वडोदरा' LOC,LOC
+373,missed entity,'वड़ोदरा' LOC,LOC
+374,missed entity,'पर्यटन और सांस्कृतिक मामलों' ORG,ORG
+376,wrong type,'अम्बाला' gold ORG → pred LOC,ORG
+378,text not copied exactly,'झंझा' LOC,LOC
+378,missed entity,'झांसी' LOC,LOC
+381,spurious entity,'वीरे दी वेडिंग' PER,PER
+383,missed entity,'विपक्ष' ORG,ORG
+384,spurious entity,'भारतीय खेल प्राधिकरण' ORG,ORG
+384,wrong type,'साई' gold PER → pred ORG,PER
+386,boundary: too short,gold 'मम्मा बैंग्टा' PER → pred 'मम्मा' PER,PER
+386,spurious entity,'बैंग्टा' PER,PER
+392,boundary: too short,gold 'पैगंबर मोहम्मद' PER → pred 'मोहम्मद' PER,PER
+394,spurious entity,'कला मंदिर' LOC,LOC
+395,missed entity,'भारतीय उच्चायोग' ORG,ORG
+397,boundary: too short + wrong type,gold 'पंजाब दुकानें तथा वाणिज्यिक प्रतिष्ठान' ORG → pred 'पंजाब' LOC,ORG
+398,spurious entity,'थ्रोट स्वाब' ORG,ORG
+398,spurious entity,'पेशाब' ORG,ORG
+402,missed entity,'राजनाथ सिंह' PER,PER
+402,missed entity,'रक्षा विभाग' ORG,ORG
+403,missed entity,'आंध्र प्रदेश' LOC,LOC
+403,missed entity,'एमएसपी' ORG,ORG
+407,boundary: too long,gold 'माइक्रोसॉफ्ट' ORG → pred 'माइक्रोसॉफ्ट इंस्टालर' ORG,ORG
+408,spurious entity,'आईएचजीएफ' ORG,ORG
+409,spurious entity,'नौसेना' ORG,ORG
+412,boundary: too short,gold 'केन्द्रीय शहरी विकास' ORG → pred 'शहरी विकास' ORG,ORG
+412,spurious entity,'मंत्रालय' ORG,ORG
+412,missed entity,'राज्यों' LOC,LOC
+414,missed entity,'बीएसए' ORG,ORG
+420,boundary: too long,gold 'दिल्ली' LOC → pred 'दक्षिण दिल्ली' LOC,LOC
+420,missed entity,'राष्ट्रीय राजमार्ग आठ' LOC,LOC
+420,missed entity,'राष्ट्रीय राजमार्ग - 8' LOC,LOC
+423,spurious entity,'मंत्रालय' ORG,ORG
+426,spurious entity,'श्री मदन लाल खुराना' PER,PER
+426,missed entity,'मदन लाल खुराना जी' PER,PER
+427,spurious entity,'नेशनल एग्रीकल्चर मार्केट' ORG,ORG
+429,missed entity,'व्हाट्सएप' ORG,ORG
+435,spurious entity,'मणिकर्णिकाः' PER,PER
+435,text not copied exactly,'झंझा' LOC,LOC
+442,boundary: too short,gold 'नियाल ओ ' ब्रायन' PER → pred 'नियाल ओ' PER,PER
+442,boundary: too long + wrong type,gold 'आयरलैंड' LOC → pred 'ब्रायन आयरलैंड' PER,LOC
+443,missed entity,'यूक्रेन' LOC,LOC
+445,text not copied exactly,'सीएचएल' ORG,ORG
+446,boundary: too long,gold 'ब्रह्मू' PER → pred 'सूबेदार मेजर ब्रह्मू' PER,PER
+446,text not copied exactly,'सायरम भारद्वाज' PER,PER
+446,missed entity,'सीताराम भारद्वाज' PER,PER
+447,text not copied exactly,'रेन बसेरा' PER,PER
+447,missed entity,'रैन बसेरा' LOC,LOC
+449,spurious entity,'पश्चिमी तट' LOC,LOC
+449,boundary: too short,gold 'ग़ज़्ज़ा पट्टी' LOC → pred 'ग़ज़्ज़ा' LOC,LOC
+450,spurious entity,'DA' ORG,ORG
+450,missed entity,'जदयू' ORG,ORG
+450,missed entity,'चुनाव आयोग' ORG,ORG
+451,spurious entity,'विधानसभा' ORG,ORG
+453,boundary: too short + wrong type,gold 'मोदी सरकार' ORG → pred 'मोदी' PER,ORG
+454,missed entity,'बोर्ड एकादश' ORG,ORG
+456,boundary: too long,gold 'मनोज कुमार महतो' PER → pred 'एसडीपीओ मनोज कुमार महतो' PER,PER
+458,spurious entity,'बीबीओयू' ORG,ORG
+460,missed entity,'नेशनल असेंबली' ORG,ORG
+461,spurious entity,'महागठबंधन' ORG,ORG
+461,missed entity,'पीएमएल - एन' ORG,ORG
+462,boundary: too long,gold 'पाकिस्तान तहरीक - ए - इंसाफ' ORG → pred 'पाकिस्तान तहरीक - ए - इंसाफ पार्टी' ORG,ORG
+463,missed entity,'नीति आयोग' ORG,ORG
+464,spurious entity,'एससी' ORG,ORG
+465,spurious entity,'बांग्लादेशियों' LOC,LOC
+465,spurious entity,'केंद्र' ORG,ORG
+467,boundary: too short,gold 'जोधपुर संभाग' LOC → pred 'जोधपुर' LOC,LOC
+467,spurious entity,'जोधपुर' LOC,LOC
+467,boundary: too short,gold 'के मथुरादास माथुर' LOC → pred 'मथुरादास माथुर' LOC,LOC
+467,missed entity,'यहां' LOC,LOC
+468,missed entity,'प्रशांत पोळ' PER,PER
+469,wrong type,'एमएम राकेश' gold PER → pred ORG,PER
+469,spurious entity,'ईडी' ORG,ORG
+469,spurious entity,'पीएंडए' ORG,ORG
+469,boundary: too long,gold 'एसएन' PER → pred 'एसएन आबिदी' PER,PER
+469,missed entity,'आबिदी' ORG,ORG
+470,boundary: too short,gold 'एमजीएम अस्पताल' LOC → pred 'एमजीएम' LOC,LOC
+471,missed entity,'सी – डैक' ORG,ORG
+475,wrong type,'इनेलो' gold ORG → pred PER,ORG
+480,missed entity,'रायपुर' LOC,LOC
+482,boundary: too short,gold 'जनता दल यूनाइटेड ( जेडीयू )' ORG → pred 'जनता दल' ORG,ORG
+482,spurious entity,'जेडीयू' ORG,ORG
+484,missed entity,'राज्य पुलिस' ORG,ORG
+488,spurious entity,'एबी सक्सोन लिफ्टों' ORG,ORG
+488,missed entity,'मार्को' PER,PER
+489,boundary: too long + wrong type,gold 'दिल्ली' LOC → pred 'आईपीएस दिल्ली' ORG,LOC
+490,boundary: too long,gold 'रबाडा' PER → pred 'रबाडा धोनी' PER,PER
+490,missed entity,'धोनी' PER,PER
+491,text not copied exactly,'टीना' PER,PER
+491,missed entity,'टीनू दहिया' PER,PER
+491,missed entity,'पूजा' PER,PER
+491,missed entity,'प्रियंका' PER,PER
+491,missed entity,'नेहा दहिया' PER,PER
+498,text not copied exactly,'न नागिन' PER,PER
+503,boundary: too short,gold 'प्रिंस नरुला' PER → pred 'नरुला' PER,PER
+503,missed entity,'दीप्ति' PER,PER
+505,missed entity,'टोक्यो' LOC,LOC
+509,spurious entity,'मंत्रालयी समिति' ORG,ORG
+510,spurious entity,'हजकां' ORG,ORG
+512,missed entity,'ड्रग कंट्रोलर' ORG,ORG
+514,spurious entity,'पानीपत' LOC,LOC
+514,wrong type,'राहुल भट्ठा' gold ORG → pred PER,ORG
+516,boundary: too long + wrong type,gold 'हरियाणा' LOC → pred 'हरियाणा राज्य चतुर्थ श्रेणी सरकारी कर्मचारी यूनियन' ORG,LOC
+516,missed entity,'हप्र' LOC,LOC
+516,missed entity,'चतुर्थ श्रेणी सरकारी कर्मचारी यूनियन' ORG,ORG
+517,spurious entity,'ऐ जज़बा' PER,PER
+519,text not copied exactly,'राष्ट्रीय लाेक अदालत' ORG,ORG
+519,missed entity,'नेशनल लाेक अदालत' ORG,ORG
+522,spurious entity,'स्वच्छ भारत मिशन' ORG,ORG
+523,spurious entity,'मानव संसाधन विकास' ORG,ORG
+524,missed entity,'पाकिस्तान क्रिकेट टीम' ORG,ORG
+526,boundary: too short,gold 'एनपीडीआरआर )' ORG → pred 'एनपीडीआरआर' ORG,ORG
+526,missed entity,'आपदा जोखिम न्यूनीकरण (' ORG,ORG
+526,missed entity,'राष्ट्रीय मंच' ORG,ORG
+530,wrong type,'ग्राम सचिवालय' gold ORG → pred LOC,ORG
+531,spurious entity,'सूमो' PER,PER
+531,boundary: too short,gold 'कैराना मुजफ्फरनगर' LOC → pred 'मुजफ्फरनगर' LOC,LOC
+531,wrong type,'लोनी बार्डर' gold LOC → pred PER,LOC
+532,spurious entity,'एक्सप्रेसवे' ORG,ORG
+532,spurious entity,'सूमो' LOC,LOC
+534,boundary: too long,gold 'रिलायंस' ORG → pred 'रिलायंस रिलायंस' ORG,ORG
+534,missed entity,'रिलायंस' ORG,ORG
+535,wrong type,'यूपी' gold LOC → pred ORG,LOC
+536,boundary: too short,gold 'भारतीय जनता पार्टी ( भाजपा )' ORG → pred 'भारतीय जनता पार्टी' ORG,ORG
+536,spurious entity,'भाजपा' ORG,ORG
+539,boundary: too short + wrong type,gold 'पंजाब सरकार' ORG → pred 'पंजाब' LOC,ORG
+540,boundary: too short + wrong type,gold 'पंजाब सरकार' ORG → pred 'पंजाब' LOC,ORG
+544,spurious entity,'राम मंदिर' LOC,LOC
+544,boundary: too long,gold 'श्री श्री रविशंकर' PER → pred 'श्री श्री रविशंकर भागवत' PER,PER
+544,missed entity,'भागवत' PER,PER
+545,boundary: too short,gold 'वेद व्यास कॉलेज मधेपुरा' LOC → pred 'मधेपुरा' LOC,LOC
+545,spurious entity,'वेद व्यास कॉलेज' ORG,ORG
+546,spurious entity,'बस स्टैंड' LOC,LOC
+547,spurious entity,'संघ' ORG,ORG
+549,boundary: too long + wrong type,gold 'ब्रिटेन' LOC → pred 'ब्रिटेन के राष्ट्रीय साइबर सुरक्षा केंद्र' ORG,LOC
+549,missed entity,'राष्ट्रीय साइबर सुरक्षा केंद्र' ORG,ORG
+552,invalid JSON,"{""entities"": [{""text"": ""चंकी पांडे"", ""type"": ""PER""}, {""text"": ""राजपाल यादव"", ""ty",PER
+554,text not copied exactly,'केलाक्टर' PER,PER
+554,text not copied exactly,'इसीम जाति कल्याण विभाग' ORG,ORG
+554,missed entity,'आदिम जाति कल्याण विभाग' ORG,ORG
+555,spurious entity,'स्वाधिनता सैनानी' PER,PER
+555,missed entity,'भीमा नायक' PER,PER
+557,spurious entity,'कंगारू' ORG,ORG
+558,boundary: too short,gold 'डॉ . मनमोहन सिंह' PER → pred 'मनमोहन सिंह' PER,PER
+559,boundary: too short,gold 'भारतीय कम्युनिस्ट पार्टी ( माले )' ORG → pred 'भारतीय कम्युनिस्ट पार्टी' ORG,ORG
+559,spurious entity,'माले' ORG,ORG
+561,missed entity,'डब्ल्यूएचओं' ORG,ORG
+562,spurious entity,'गंगा' LOC,LOC
+562,missed entity,'इंद्रपुरी कॉलोनी' LOC,LOC
+564,boundary: too short + wrong type,gold 'नीतीश सरकार' ORG → pred 'नीतीश' PER,ORG
+564,boundary: too short,"gold '5 , देशरत्न मार्ग' LOC → pred 'देशरत्न' LOC",LOC
+564,spurious entity,'पोलो रोड बंगला' LOC,LOC
+564,missed entity,"'1 , पोलो रोड' LOC",LOC
+565,boundary: too short,gold 'मप्र हाईकोर्ट' ORG → pred 'मप्र' ORG,ORG
+566,missed entity,'विराट' PER,PER
+567,boundary: too short + wrong type,gold 'ईएसआई अस्पताल' LOC → pred 'ईएसआई' ORG,LOC
+567,spurious entity,'अर्धनग्न' ORG,ORG
+568,spurious entity,'PUBG' ORG,ORG
+571,missed entity,'घंटाघर' LOC,LOC
+572,text not copied exactly,'मसाले डोसा' PER,PER
+574,spurious entity,'आर - पार' ORG,ORG
+576,wrong type,'इनेलो' gold ORG → pred PER,ORG
+576,wrong type,'इनेलो' gold ORG → pred PER,ORG
+577,spurious entity,'संघ' ORG,ORG
+578,missed entity,'जेटली' PER,PER
+580,spurious entity,'एनआरसी' ORG,ORG
+581,missed entity,'पुड्डुचेरी' LOC,LOC
+582,boundary: too long,gold 'सैनी' PER → pred 'सैनी शनिवार' PER,PER
+583,boundary: too short,gold 'पुंछ सेक्टर' LOC → pred 'पुंछ' LOC,LOC
+583,missed entity,'भारतीय सेना' ORG,ORG
+588,spurious entity,'लोकसभा' ORG,ORG
+589,wrong type,'आयुर्विज्ञान महाविद्यालय' gold ORG → pred LOC,ORG
+590,invalid JSON,"{""entities"": [{""text"": ""एसके त्यागी"", ""type"": ""PER""}, {""text"": ""डीएन चौबे"", ""typ",PER
+591,wrong type,'यूपी' gold LOC → pred ORG,LOC
+591,missed entity,'नरमू' LOC,LOC
+593,spurious entity,'अटल सुहाग' PER,PER
+593,spurious entity,'सुखमय' PER,PER
+594,boundary: too short + wrong type,gold 'नरेंद्र मोदी सरकार' ORG → pred 'नरेंद्र मोदी' PER,ORG
+599,missed entity,'ईन्डोनेशिया' LOC,LOC
+599,missed entity,'फ़्रांस' LOC,LOC
+601,boundary: too long + wrong type,gold 'दिल्ली' LOC → pred 'दिल्ली की टेलीवन कंज्यूमर प्राइवेट लिमिटेड' ORG,LOC
+601,spurious entity,'दिव्या जीवन किट' ORG,ORG
+601,missed entity,'टेलीवन कंज्यूमर प्राइवेट लिमिटेड' ORG,ORG
+602,boundary: too short + wrong type,gold 'मोदी सरकार' ORG → pred 'मोदी' PER,ORG
+602,spurious entity,'प्रधानमंत्री कौशल विकास योजना' ORG,ORG
+602,spurious entity,'मेक इन इंडिया' ORG,ORG
+602,spurious entity,'स्टार्टअप इंडियन' ORG,ORG
+602,spurious entity,'प्रधानमंत्री युवा उद्यमी योजना' ORG,ORG
+602,spurious entity,'प्रधानमंत्री मुद्रा योजना' ORG,ORG
+606,missed entity,'इनेलो' ORG,ORG
+609,wrong type,'राजसमंद' gold LOC → pred PER,LOC
+609,text not copied exactly,'महासम्मी' PER,PER
+609,missed entity,'खटीक' PER,PER
+609,missed entity,'माहेश्वरी' PER,PER
+610,boundary: too long,gold 'अग्निवेश' PER → pred 'स्वामी अग्निवेश' PER,PER
+612,text not copied exactly,'दिवाचंद यादव' PER,PER
+612,missed entity,'जहांगीराबाद' LOC,LOC
+612,missed entity,'डालचंद यादव' PER,PER
+613,boundary: too short,gold 'सविता ( पुनिया )' PER → pred 'सविता' PER,PER
+613,spurious entity,'पुनिया' PER,PER
+614,boundary: too long,gold 'आसियान' ORG → pred 'आसियान संघ' ORG,ORG
+614,missed entity,'ईरान' LOC,LOC
+615,missed entity,'ट्विटर' ORG,ORG
+615,missed entity,'ट्विटर' ORG,ORG
+616,missed entity,'एकलव्य स्टेडियम' LOC,LOC
+616,missed entity,'अर्बन एस्टेट' ORG,ORG
+617,missed entity,'नई दिल्लीः' LOC,LOC
+621,boundary: too long,gold 'सुप्रीम कोर्ट' ORG → pred 'महाराष्ट्र सरकार सुप्रीम कोर्ट' ORG,ORG
+625,spurious entity,'झरिया' LOC,LOC
+629,spurious entity,'बुनियादी सुविधा कोष' ORG,ORG
+629,spurious entity,'पंजीकरण शुल्क के जरिए विकास कोष' ORG,ORG
+634,spurious entity,'सरयूतट' PER,PER
+634,boundary: too short,gold 'उभरे राम' PER → pred 'राम' PER,PER
+636,spurious entity,'पीजी होस्टल सीज' ORG,ORG
+640,spurious entity,'समुद्री शिपिंग उद्योग' ORG,ORG
+640,spurious entity,'उच्च - सल्फर बंकर' ORG,ORG
+641,boundary: too short,gold 'इंडिया - चाइना बॉर्डर रोड - आइ' LOC → pred 'इंडिया' LOC,LOC
+641,spurious entity,'चाइना' LOC,LOC
+643,missed entity,'इंडिया ग्रीन' LOC,LOC
+645,boundary: too short,gold 'मेदांता अस्पताल' LOC → pred 'मेदांता' LOC,LOC
+646,spurious entity,'रामलीला' ORG,ORG
+647,missed entity,'राम' PER,PER
+648,spurious entity,'बौरर' PER,PER
+652,boundary: too long,gold 'बदनावर' LOC → pred 'बदनावर रोड़' LOC,LOC
+652,boundary: too long,gold 'दिनेश सिंह राठौर' PER → pred 'टीआई दिनेश सिंह राठौर' PER,PER
+653,boundary: too long,gold 'सेंधवा' LOC → pred 'सेंधवा रोड' LOC,LOC
+656,spurious entity,'भारत' LOC,LOC
+656,boundary: too long,gold 'रामचंद्र गुहा' PER → pred 'आरंभ रामचंद्र गुहा' PER,PER
+656,missed entity,'शृृंखला' LOC,LOC
+656,missed entity,'टीम इंडिया' ORG,ORG
+656,missed entity,'आईपीएल' ORG,ORG
+656,missed entity,'आईपीएल' ORG,ORG
+658,spurious entity,'सीएए' ORG,ORG
+658,spurious entity,'एनआरसी' ORG,ORG
+660,spurious entity,'राज्य सरकार' ORG,ORG
+660,text not copied exactly,'मातेरहाट' LOC,LOC
+660,missed entity,'माझेरहाट' LOC,LOC
+661,spurious entity,'प्रदेश विश्वविद्यालय' ORG,ORG
+662,missed entity,'हप्र' LOC,LOC
+664,text not copied exactly,'अबीरल तिवारी' PER,PER
+664,spurious entity,'एचडीएम' ORG,ORG
+664,spurious entity,'सदर' LOC,LOC
+664,spurious entity,'सदर' LOC,LOC
+664,spurious entity,'सीओ सदर' ORG,ORG
+664,boundary: too long + wrong type,gold 'देवआनंद' PER → pred 'सीओ देवआनंद' ORG,PER
+664,missed entity,'अबिरल तिवारी' PER,PER
+664,missed entity,'अबुल कलाम' PER,PER
+665,spurious entity,'सरे' PER,PER
+666,spurious entity,'लोक स्वास्थ्य परिवार कल्याण' ORG,ORG
+667,boundary: too short,gold 'जे डब्ल्यू मैरियट एयरोसिटी होटल' LOC → pred 'जे डब्ल्यू मैरियट एयरोसिटी' LOC,LOC
+668,spurious entity,'धनतेरस' PER,PER
+668,spurious entity,'यम दीप' PER,PER
+668,text not copied exactly,'दीपा' PER,PER
+668,spurious entity,'गोवर्द्धन पूजा' PER,PER
+668,spurious entity,'भैयादूज' PER,PER
+670,spurious entity,'ईशान कोण' LOC,LOC
+670,spurious entity,'नैऋत्य कोण' LOC,LOC
+672,wrong type,'नौणा' gold LOC → pred ORG,LOC
+672,spurious entity,'गुम्मा' LOC,LOC
+675,missed entity,'मॉडल टाउन' LOC,LOC
+679,wrong type,'आस्था विद्या मंदिर' gold ORG → pred LOC,ORG
+683,spurious entity,'पूरी जिला पंचायत' ORG,ORG
+685,text not copied exactly,'सिटा बेक तिर्की' PER,PER
+685,missed entity,'सचिता बेक तिर्की' PER,PER
+686,spurious entity,'सेना' ORG,ORG
+687,boundary: too short + wrong type,gold 'सलमान खान प्रोडक्शन' ORG → pred 'सलमान खान' PER,ORG
+689,missed entity,'राष्ट्रपति भवन' LOC,LOC
+692,spurious entity,'अंसतुष्ट' PER,PER
+692,boundary: too short + wrong type,gold 'अभिनव भारत' ORG → pred 'भारत' LOC,ORG
+695,boundary: too long,gold 'करपात्री' PER → pred 'स्वामी करपात्री' PER,PER
+695,spurious entity,'गोरक्षा पीठ' LOC,LOC
+695,spurious entity,'शंकराचार्य' PER,PER
+695,boundary: too long,gold 'स्वरुपानंद' PER → pred 'स्वामी स्वरुपानंद' PER,PER
+696,boundary: too short,gold 'जम्मू - कश्मीर' LOC → pred 'जम्मू' LOC,LOC
+696,spurious entity,'कश्मीर' LOC,LOC
+698,invalid JSON,"{""entities"": [{""text"": ""रजत संघ"", ""type"": ""ORG""}, {""text"": ""अरुण भाटिया संघ"", ""t",ORG
+699,spurious entity,'अंतरमहाद्वीपीय बैलिस्टिक मिसाइल' ORG,ORG
+699,spurious entity,'आईसीबीएम' ORG,ORG
+699,wrong type,'प्योंगयांग' gold LOC → pred PER,LOC
+705,spurious entity,'केंद्रीय मंत्रिमंडल' ORG,ORG
+706,boundary: too short + wrong type,gold 'असम विधान सभा' ORG → pred 'असम' LOC,ORG
+709,missed entity,'मुंबई' LOC,LOC
+709,missed entity,'बिहार' LOC,LOC
+711,missed entity,'इंडिया' LOC,LOC
+713,spurious entity,'जत' LOC,LOC
+718,spurious entity,'जापान ओपन' ORG,ORG
+719,spurious entity,'आईपीएल' ORG,ORG
+725,missed entity,'जी की दंबगई' PER,PER
+729,wrong type,'परमेश्वर' gold ORG → pred PER,ORG
+730,spurious entity,'पार्थी' PER,PER
+732,boundary: too long,gold 'अंबेडकर' PER → pred 'अंबेडकर जयंती' PER,PER
+732,spurious entity,'सड़क दूधली' LOC,LOC
+733,spurious entity,'कुल्लू' LOC,LOC
+733,missed entity,'विजिलेंस' ORG,ORG
+734,boundary: too short,gold 'धान माया तमांग' PER → pred 'धान' PER,PER
+734,spurious entity,'माया तमांग' PER,PER
+735,spurious entity,'कुरुक्षेत्र' LOC,LOC
+735,spurious entity,'हप्र' LOC,LOC
+741,boundary: too short,gold 'अंजान शख्स' PER → pred 'अंजान' PER,PER
+742,spurious entity,'गुरु पूर्णिमा' PER,PER
+742,spurious entity,'रक्षा बंधन' PER,PER
+742,spurious entity,'भाई दौज' PER,PER
+742,spurious entity,'भाई बहन' PER,PER
+742,text not copied exactly,'वा करवाचौथ' PER,PER
+742,spurious entity,'माता और संतान' PER,PER
+742,spurious entity,'गंगा दशहरा' PER,PER
+742,spurious entity,'तुलसी विवाह' PER,PER
+742,spurious entity,'प्रकृति' PER,PER
+742,missed entity,'गौरी' PER,PER
+742,missed entity,'गणेश' PER,PER
+743,boundary: too short + wrong type,gold 'एसडीओ कर्मबीर सिंह' PER → pred 'एसडीओ' ORG,PER
+743,spurious entity,'कर्मबीर सिंह' PER,PER
+747,missed entity,'अस्थि कलश यात्रा' PER,PER
+748,missed entity,'उत्तर प्रदेश' LOC,LOC
+750,boundary: too long + wrong type,gold 'इंडिया' LOC → pred 'टीम इंडिया' ORG,LOC
+752,spurious entity,'मंडी' LOC,LOC
+752,missed entity,'सुंदरनगर' LOC,LOC
+753,boundary: too long,gold 'स्कूल शिक्षा परिषद्' ORG → pred 'राजस्थान स्कूल शिक्षा परिषद्' ORG,ORG
+754,spurious entity,'खगड़िया अस्पताल' LOC,LOC
+754,missed entity,'जीआरपी' ORG,ORG
+755,invalid JSON,"{""entities"": [{""text"": ""दीक्षा धुधला"", ""type"": ""PER""}, {""text"": ""निधि सलोह"", ""ty",PER
+756,missed entity,'राम' PER,PER
+757,spurious entity,'पद्मावत' PER,PER
+758,spurious entity,'भारत' LOC,LOC
+761,boundary: too short,gold 'मोईन अली' PER → pred 'अली' PER,PER
+763,spurious entity,'जानू गायकर' PER,PER
+766,wrong type,'दिल्ली' gold ORG → pred LOC,ORG
+767,boundary: too long + wrong type,gold 'दिल्ली' LOC → pred 'दिल्ली सरकार' ORG,LOC
+769,boundary: too short,gold 'नेशनल क्रिकेट अकादमी बंगलौर' ORG → pred 'नेशनल क्रिकेट अकादमी' ORG,ORG
+769,spurious entity,'बंगलौर' LOC,LOC
+770,boundary: too long + wrong type,gold 'नोएडा' LOC → pred 'नोएडा मेट्रो' ORG,LOC
+770,missed entity,'मेट्रो' ORG,ORG
+770,missed entity,'आईजीबीसी' ORG,ORG
+771,spurious entity,'मेक्सिको' LOC,LOC
+772,spurious entity,'रूस' LOC,LOC
+774,spurious entity,'नीमच' LOC,LOC
+774,missed entity,'सदन' ORG,ORG
+775,missed entity,'फेसबुक' ORG,ORG
+776,boundary: too long,gold 'रहनकला' LOC → pred 'रहनकला टोल' LOC,LOC
+777,missed entity,'एमजीडी' ORG,ORG
+779,boundary: too long,gold 'रोड' LOC → pred 'रजबी रोड' LOC,LOC
+779,boundary: too short + wrong type,gold 'अकबर मैरिज' LOC → pred 'अकबर' PER,LOC
+781,boundary: too short,gold 'राज्य महिला आयोग' ORG → pred 'महिला आयोग' ORG,ORG
+783,missed entity,'औरैया' PER,PER
+785,spurious entity,'देवी' PER,PER
+787,missed entity,'यूपी' LOC,LOC
+788,boundary: too long,gold 'भुक्कल नवाब' PER → pred 'एमएलसी भुक्कल नवाब' PER,PER
+788,missed entity,'कड़ी' LOC,LOC
+791,missed entity,'कड़ी' LOC,LOC
+791,missed entity,'एमएलसी' ORG,ORG
+792,spurious entity,'प्रणय' PER,PER
+792,spurious entity,'श्रृंगार' PER,PER
+793,text not copied exactly,'पालिक पार्षदों' ORG,ORG
+793,text not copied exactly,'जलपूर्ति विभाग' ORG,ORG
+793,spurious entity,'जलघर' LOC,LOC
+793,missed entity,'जलापूर्ति' ORG,ORG
+794,missed entity,'स़िर्फउनके' ORG,ORG
+795,spurious entity,'पीएचडी' ORG,ORG
+795,spurious entity,'सिंवोजियम' ORG,ORG
+795,missed entity,'वैश्विक जीव विज्ञान संग्रहण' ORG,ORG
+795,missed entity,'एकीकृत' ORG,ORG
+797,boundary: too long,gold 'शिल्पा' PER → pred 'शिल्पा शिंदे' PER,PER
+797,spurious entity,'प्रिया प्रकाश वाला' PER,PER
+798,wrong type,'हरियाणा' gold ORG → pred LOC,ORG
+799,text not copied exactly,'चतन आनंद' PER,PER
+799,missed entity,'चेतन आनंद' PER,PER
+800,spurious entity,'रांचीः' LOC,LOC
+800,missed entity,'कॉलेजों' ORG,ORG
+802,missed entity,'हाई कोर्ट' ORG,ORG
+804,wrong type,'रिम्स' gold LOC → pred ORG,LOC
+805,missed entity,'विधानसभा' ORG,ORG
+806,spurious entity,'राजद' ORG,ORG
+811,missed entity,'होडल' LOC,LOC
+812,spurious entity,'अस्पतान कैंपस' LOC,LOC
+816,boundary: too long,gold 'आय समिति' ORG → pred 'आय आय समिति' ORG,ORG
+820,spurious entity,'मंडी' LOC,LOC
+820,boundary: too long,gold 'सरकाघाट' LOC → pred 'निस सरकाघाट' LOC,LOC
+821,spurious entity,'प्रदेश' LOC,LOC
+822,boundary: too long,gold 'नीतीश' PER → pred 'सीएम नीतीश' PER,PER
+826,boundary: too long,gold 'पंडित मनीष शर्मा' PER → pred 'ज्योतिषाचार्य पंडित मनीष शर्मा' PER,PER
+826,boundary: too short,gold 'देवी लक्ष्मी मां' PER → pred 'लक्ष्मी मां' PER,PER
+827,boundary: too short,gold 'मां लक्ष्मी' PER → pred 'लक्ष्मी' PER,PER
+828,boundary: too short,gold 'मां लक्ष्मी' PER → pred 'लक्ष्मी' PER,PER
+829,spurious entity,'PCS' ORG,ORG
+830,spurious entity,'महेन्द्रगढ़' LOC,LOC
+831,text not copied exactly,'कायान गादिया' PER,PER
+831,missed entity,'कयान गादिया' PER,PER
+837,missed entity,'लोकसभा' ORG,ORG
+838,text not copied exactly,'रामेश सेना' PER,PER
+838,spurious entity,'सूसन' PER,PER
+838,wrong type,'अन्ना' gold ORG → pred PER,ORG
+838,missed entity,'श्रीराम सेना' PER,PER
+842,spurious entity,'पदम भूषण' PER,PER
+846,missed entity,'अमेरिका' LOC,LOC
+847,missed entity,'इराकी जॉइंट मिलिट्री' ORG,ORG
+848,spurious entity,'इस आयोग' ORG,ORG
+849,boundary: too short,gold 'राष्ट्रकवि दिनकर' PER → pred 'दिनकर' PER,PER
+849,spurious entity,'उर्वशी' PER,PER
+850,boundary: too long,gold 'रितु रंजन' PER → pred 'श्रीमति रितु रंजन' PER,PER
+850,boundary: too long,gold 'रचना सागर' PER → pred 'श्रीमति रचना सागर' PER,PER
+854,missed entity,'स्कोडा रैपिड' ORG,ORG
+856,spurious entity,'मृतिका' PER,PER
+857,spurious entity,'स्वप्ना' PER,PER
+857,missed entity,'Firstpost Hindi' ORG,ORG
+858,spurious entity,'सद्दाम' PER,PER
+858,boundary: too short,gold 'मोहम्मद रज़ा पहलवी' PER → pred 'मोहम्मद रज़ा' PER,PER
+858,text not copied exactly,'इश्லாमी क्रांति' ORG,ORG
+858,missed entity,'ईरान' LOC,LOC
+860,missed entity,'भाजपा' ORG,ORG
+860,missed entity,'शोकसभा' ORG,ORG
+860,missed entity,'शोक सभा' ORG,ORG
+865,missed entity,'ममता' PER,PER
+866,text not copied exactly,'कुमारिन शैलजा' PER,PER
+866,missed entity,'कुमारी शैलजा' PER,PER
+866,missed entity,'कांग्रेस' ORG,ORG
+866,missed entity,'किरण चौधरी' PER,PER
